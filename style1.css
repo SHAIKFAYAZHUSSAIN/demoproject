@@ -1,0 +1,23 @@
+.id_card{
+    width: 300px;
+    padding: 20px;
+    border: black solid 5px;
+    border-radius: 15px;
+    margin: 20px auto;
+    background-color: blueviolet;   
+}
+img{
+    border-radius: 50%;
+    border: white 2px solid;
+}
+button{
+    background-color: blue;
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px 20px;
+}
